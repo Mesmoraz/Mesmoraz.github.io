@@ -120,6 +120,8 @@ p { margin: 0 0 1em; }
 .card-feature .shot img { width: 100%; aspect-ratio: 1280 / 430; object-fit: cover; object-position: left top; }
 .card-feature .card-body { max-width: 760px; }
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.card-wide { grid-column: 1 / -1; }
+.card-wide .card-body { max-width: 760px; }
 
 .cs { margin: 18px 0 0; display: grid; grid-template-columns: 84px 1fr; gap: 10px 14px; font-size: 15.5px; }
 .cs dt { font: 500 12px/1.9 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
