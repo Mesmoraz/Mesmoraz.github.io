@@ -58,11 +58,11 @@
                         <p>Hello, in this blog post I'll be covering how I created a Hover Actor Component in Unreal 5 (UE5) in order to create hovering vehicles. This post will cover, my intention, my abstraction, the implementation, my results, and reflection on my implementation.</p>
                         <h3><strong>Intentions</strong></h3>
                         <p>My goal is to create a set of custom vehicles that standout from the typical car or tank tutorials that flood the internet. It is a challenge for me to apply my development skills, learn new skills, and potentially teach others my steps and learn from others better possible steps to take in the future. Below I attached a couple of images that were the base of my inspiration for the types of vehicle mechanics I want to create. I also do not have enough experience in Blender to create my own 3D models and I found it difficult to find free assets to use in order to create this specific implementation.</p>
-                        <p><img src="/images/9-12-2022/inspiration-mech.jpg" style="display: block; width: 50%;  margin-left: auto;  margin-right: auto;"></p>
-                        <p><img src="/images/9-12-2022/inspiration-mech2.jpg" style="display: block; width: 50%;  margin-left: auto;  margin-right: auto;"></p>
+                        <p><img src="/assets/images/9-12-2022/inspiration-mech.jpg" style="display: block; width: 50%;  margin-left: auto;  margin-right: auto;"></p>
+                        <p><img src="/assets/images/9-12-2022/inspiration-mech2.jpg" style="display: block; width: 50%;  margin-left: auto;  margin-right: auto;"></p>
                         <h3><strong>Abstraction</strong></h3>
                         <p>Because I knew I wouldn't have the correct model to work with I decide to implement from where I could. I had done a previous tutorial project from gamedev.tv that involved cartoon looking tanks.
-                        <img src="/images/9-12-2022/abstraction-toontank.png" style="display: block; width: 80%;  margin-left: auto;  margin-right: auto;"/>
+                        <img src="/assets/images/9-12-2022/abstraction-toontank.png" style="display: block; width: 80%;  margin-left: auto;  margin-right: auto;"/>
                         </p>
                         <p>For the HoverComponent to work, I wanted it to act like a spring. A spring that carries the vehicle around and maintains an FVector distance from the ground to the vehicle at all times. The Spring could be very sturdy or it could be a bit flimsy depending on the vehicle.</p>
                         <h3><strong>Implementation</strong></h3>

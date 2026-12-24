@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taylor G. Philpott · Build Platforms and Developer Tools</title>
+  <meta name="description" content="Build and test pipelines, CI reliability and developer tools by Taylor G. Philpott, with playable game projects.">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="stylesheet" href="page.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">Taylor G. Philpott</a>
+    <nav aria-label="Main">
+      <a href="#games">Games</a>
+      <a href="#about" class="nav-wide">About</a>
+      <a href="https://github.com/Mesmoraz" class="nav-gh">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <h1>I build pipelines that game developers can trust.</h1>
+    <p class="lede">I work on Unity's XR platform in C# and Python. My job is the stretch between "I changed something" and "it works on every device we ship to".</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#cases">See the build work</a>
+      <a class="btn btn-primary" href="#games">See the games</a>
+    </div>
+  </section>
+
+  <section id="games" class="section wrap">
+    <h2 class="section-title">Games and tools I've built</h2>
+
+    <article class="card card-feature">
+      <a class="shotlink" href="https://github.com/Mesmoraz/FlagRush"><img src="media/flagrush.jpg" width="1280" height="719" alt="FlagRush match mode: a crowd of blue team players moving around a box in the arena, seen from above"></a>
+      <div class="card-body">
+        <h3>FlagRush</h3>
+        <p class="tags">C# · Unity DOTS · Netcode for Entities</p>
+        <p class="summary">Server-authoritative capture the flag with 150 players, running in a browser tab.</p>
+        <dl class="cs">
+          <dt>Why</dt><dd>To test whether 100 to 150 players with a server in charge can work in a browser, and to measure what it costs.</dd>
+          <dt>Result</dt><dd>60 ticks a second and a 6.1 ms frame at 150 players, with 149 of them bots. Sending each position once cut snapshot traffic by about 45% in the Editor test.</dd>
+          <dt>Build</dt><dd>Headless command-line build, EditMode and PlayMode tests, and a scripted deploy to the web.</dd>
+          <dt>Limits</dt><dd>No lag compensation and no dedicated server yet. Measured on one 20-core Windows PC.</dd>
+        </dl>
+        <p class="links"><a href="https://mesmoraz.github.io/FlagRush/?level=4">Play in the browser</a><a href="https://github.com/Mesmoraz/FlagRush">Code</a><a href="https://github.com/Mesmoraz/FlagRush/blob/main/docs/m1-web-spike.md">Measurements</a></p>
+      </div>
+    </article>
+
+    <div class="grid-2">
+      <article class="card clip">
+        <video controls muted loop playsinline preload="none" poster="media/tank.jpg" aria-label="Unreal Engine client and server windows showing a tank's movement replicating"><source src="media/tank.mp4" type="video/mp4"></video>
+        <div class="card-body">
+          <h3>Unreal movement replication</h3>
+          <p class="tags">C++ · Unreal Engine 5 · 2022</p>
+          <p>Client on the left, server on the right. The client predicts its own movement and replays unacknowledged moves when the server answers. Built on top of a tank tutorial project.</p>
+          <p class="links"><a href="https://mesmoraz.github.io/archive/post-10-27-2022.html">Devlog and code</a></p>
+        </div>
+      </article>
+      <article class="card clip">
+        <video controls muted loop playsinline preload="none" poster="media/saucer.jpg" aria-label="A vehicle lifting off along a float curve in Unreal Engine"><source src="media/saucer.mp4" type="video/mp4"></video>
+        <div class="card-body">
+          <h3>Unreal vehicle components</h3>
+          <p class="tags">C++ · Unreal Engine 5 · 2022</p>
+          <p>A spring-style hover component and a takeoff driven by a float curve, in the same project.</p>
+          <p class="links"><a href="https://mesmoraz.github.io/archive/post-9-12-2022.html">Hover devlog</a><a href="https://mesmoraz.github.io/archive/post-10-16-2022.html">Flight devlog</a></p>
+        </div>
+      </article>
+      <article class="card card-wide">
+        <div class="card-body">
+          <h3>Steadygate</h3>
+          <p class="tags">Python · CLI · GitHub Action · open source</p>
+          <p class="summary">A CI gate for results that vary from run to run, such as performance tests and flaky suites.</p>
+          <p>It compares a run with your own history and answers <span class="badge pass">PASS</span> <span class="badge fail">REGRESSION</span> or <span class="badge warn">INCONCLUSIVE</span>. A crashed or missing test can never turn into a pass.</p>
+          <p class="links"><a href="https://mesmoraz.github.io/steadygate/">Live demo</a><a href="https://github.com/Mesmoraz/steadygate">Code</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="section wrap">
+    <h2 class="section-title">About me</h2>
+    <div class="prose">
+      <p>I'm an SDET on Unity's XR platform team and I live in Seattle. I've been at Unity since February 2023. Most of my engine work has been in Unity, and my Unreal work so far is personal.</p>
+      <p>Before software, I taught high school English and history for five years. It's still how I work: find out where someone is stuck, then explain the system plainly.</p>
+      <p>Off and on, you'll find me in League of Legends, World of Warcraft, Overwatch or VALORANT.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact" class="site-footer">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="actions">
+      <a class="btn btn-primary" href="mailto:taylor.philpott@gmail.com">taylor.philpott@gmail.com</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/taylorgphil/">LinkedIn</a>
+      <a class="btn btn-ghost" href="https://github.com/Mesmoraz">GitHub</a>
+    </p>
+    <p class="fine">© 2026 Taylor G. Philpott</p>
+  </div>
+</footer>
+
+</body>
+</html>
