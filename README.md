@@ -14,13 +14,12 @@ Welcome to my GitHub portfolio! I'm Taylor G. Philpott, a Quality Assurance Engi
 ## 💼 Professional Experience
 
 ### Unity Technologies, Bellevue, WA  
-**XR Quality Assurance Engineer 5 (QA)**  
+**Software Development Engineer in Test, XR Platform**  
 _Feb 2023 - Present_  
-- Led QA efforts for Unity's XR functional test coverage, focusing on timely delivery for high-profile projects.
-- Implemented functional and automated testing processes for HMD performance tests, enhancing efficiency and accuracy.
-- Managed nightly automation tests using Jenkins to detect and triage performance, input, graphics, and functional issues.
-- Collaborated with Product Managers and Developers in test plan review syncs to ensure comprehensive test coverage aligned with acceptance criteria.
-- Developed automated test suites, automating 60% of manual tests within the 3D rendering engine using C#, Python, YAML, and Jenkins.
+- Build CI automation and developer tools in C# and Python.
+- Diagnose build and test failures and follow them through to a fix.
+- Work with product, QA and engineering to set priorities and deliver changes.
+- My work at Unity is internal, so this is the general shape of it.
 
 ### Tests Assured at Meta, Bellevue, WA  
 **QA Analyst**  
@@ -55,8 +54,7 @@ Completed courses through MIT OpenCourseWare, including Linear Algebra, Algorith
 
 ## 🚀 Notable Product Releases
 
-- **Unity Packages QA Lead**: Unity Meta OpenXR, AR Foundations, OpenXR, and Oculus Integration SDKs
-- **QA Engineer**: Horizon Worlds by Meta, Unity Multiplayer VR Template, Quest 3 Launch for Unity Developers
+- **QA Engineer**: Horizon Worlds by Meta
 
 ## 🌟 Personal Projects
 
