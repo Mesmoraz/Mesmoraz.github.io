@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Taylor G. Philpott · Build Platforms and Developer Tools</title>
-  <meta name="description" content="Build and test pipelines, CI reliability and developer tools by Taylor G. Philpott, with playable game projects.">
+  <meta name="description" content="Build and test pipelines, CI reliability and developer tools by Taylor G. Philpott, with personal projects you can try.">
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +19,7 @@
   <div class="wrap header-inner">
     <a class="brand" href="#top">Taylor G. Philpott</a>
     <nav aria-label="Main">
-      <a href="#games">Games</a>
+      <a href="#games">Projects</a>
       <a href="#about" class="nav-wide">About</a>
       <a href="https://github.com/Mesmoraz" class="nav-gh">GitHub</a>
     </nav>
@@ -32,7 +32,7 @@
     <h1>I build pipelines that game developers can trust.</h1>
     <p class="lede">I work on Unity's XR platform in C# and Python. My job is the stretch between "I changed something" and "it works on every device we ship to".</p>
     <div class="actions">
-      <a class="btn btn-primary" href="#games">See the games</a>
+      <a class="btn btn-primary" href="#games">See what I've made</a>
     </div>
   </section>
 
@@ -48,21 +48,21 @@
   </section>
 
   <section id="games" class="section wrap">
-    <h2 class="section-title">Games and tools I've built</h2>
+    <h2 class="section-title">Things I've made</h2>
 
     <article class="card card-feature">
-      <a class="shotlink" href="https://github.com/Mesmoraz/FlagRush"><img src="media/flagrush.jpg" width="1280" height="719" alt="FlagRush match mode: a crowd of blue team players moving around a box in the arena, seen from above"></a>
+      <a class="shotlink" href="https://github.com/Mesmoraz/FlagRush"><img src="media/flagrush.jpg" width="1280" height="719" alt="FlagRush: a crowd of simulated players on the left, and a panel on the right with controls for bots, tick rate, latency, jitter and packet loss"></a>
       <div class="card-body">
         <h3>FlagRush</h3>
         <p class="tags">C# · Unity DOTS · Netcode for Entities</p>
-        <p class="summary">Server-authoritative capture the flag with 150 players, running in a browser tab.</p>
+        <p class="summary">A netcode debugging tool that runs in a browser tab. Change latency, jitter, packet loss or tick rate and see what it does to a live session with up to 150 players.</p>
         <dl class="cs">
           <dt>Why</dt><dd>To test whether 100 to 150 players with a server in charge can work in a browser, and to measure what it costs.</dd>
           <dt>Result</dt><dd>60 ticks a second and a 6.1 ms frame at 150 players, with 149 of them bots. Sending each position once cut snapshot traffic by about 45% in the Editor test.</dd>
           <dt>Build</dt><dd>Headless command-line build, EditMode and PlayMode tests, and a scripted deploy to the web.</dd>
           <dt>Limits</dt><dd>No lag compensation and no dedicated server yet. Measured on one 20-core Windows PC.</dd>
         </dl>
-        <p class="links"><a href="https://mesmoraz.github.io/FlagRush/?level=4">Play in the browser</a><a href="https://github.com/Mesmoraz/FlagRush">Code</a><a href="https://github.com/Mesmoraz/FlagRush/blob/main/docs/m1-web-spike.md">Measurements</a></p>
+        <p class="links"><a href="https://mesmoraz.github.io/FlagRush/?level=4">Try it in the browser</a><a href="https://github.com/Mesmoraz/FlagRush">Code</a><a href="https://github.com/Mesmoraz/FlagRush/blob/main/docs/m1-web-spike.md">Measurements</a></p>
       </div>
     </article>
 
